@@ -1,9 +1,9 @@
 'use client';
 
-import { JmLeafLogo } from './components/jmaui/components/visual/JmLeafLogo';
-import JmBrandBadge from './components/jmaui/components/content/JmBrandBadge';
-import JmNinePalace from './components/jmaui/components/visual/JmNinePalace';
-import { JmLunarDate } from './components/jmaui/components/functional/JmLunarDate';
+import { JmLeafLogo } from '../components/jmaui/components/visual/JmLeafLogo';
+import JmBrandBadge from '../components/jmaui/components/content/JmBrandBadge';
+import JmNinePalace from '../components/jmaui/components/visual/JmNinePalace';
+import { JmLunarDate } from '../components/jmaui/components/functional/JmLunarDate';
 
 // 九宫格数据
 const palaceCells = [
