@@ -1,0 +1,124 @@
+/**
+ * JmButton Styles
+ * 按钮组件样式 - 参考 mt.html 简单效果，加一点质感
+ */
+
+/* 基础按钮 */
+.jm-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  -webkit-tap-highlight-color: transparent;
+  appearance: none;
+  outline: none;
+  border: none;
+}
+
+/* 禁用状态 */
+.jm-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 尺寸 */
+.jm-btn--sm {
+  padding: 8px 16px;
+  font-size: 12px;
+  border-radius: 9999px;
+  min-height: 34px;
+}
+
+.jm-btn--md {
+  padding: 10px 24px;
+  font-size: 14px;
+  border-radius: 9999px;
+  min-height: 38px;
+}
+
+.jm-btn--lg {
+  padding: 12px 32px;
+  font-size: 16px;
+  border-radius: 9999px;
+  min-height: 44px;
+}
+
+/* 主要按钮 - 参考 mt.html 纯色效果，加一点阴影 */
+.jm-btn--primary {
+  background: #da5343;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(218, 83, 67, 0.3);
+}
+
+.jm-btn--primary:hover:not(:disabled) {
+  background: #e65a4a;
+  box-shadow: 0 4px 14px rgba(218, 83, 67, 0.4);
+}
+
+.jm-btn--primary:active:not(:disabled) {
+  opacity: 0.85;
+  transform: scale(0.97);
+  box-shadow: 0 2px 6px rgba(218, 83, 67, 0.25);
+}
+
+/* 次要按钮 */
+.jm-btn--secondary {
+  background: #2f748a;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(47, 116, 138, 0.3);
+}
+
+.jm-btn--secondary:hover:not(:disabled) {
+  background: #3a849a;
+  box-shadow: 0 4px 14px rgba(47, 116, 138, 0.4);
+}
+
+.jm-btn--secondary:active:not(:disabled) {
+  opacity: 0.85;
+  transform: scale(0.97);
+  box-shadow: 0 2px 6px rgba(47, 116, 138, 0.25);
+}
+
+/* 边框按钮 */
+.jm-btn--outline {
+  background: transparent;
+  color: #da5343;
+  border: 1.5px solid #da5343;
+  box-shadow: none;
+}
+
+.jm-btn--outline:hover:not(:disabled) {
+  background: rgba(218, 83, 67, 0.08);
+}
+
+.jm-btn--outline:active:not(:disabled) {
+  background: rgba(218, 83, 67, 0.15);
+  transform: scale(0.97);
+}
+
+/* 幽灵按钮 */
+.jm-btn--ghost {
+  background: transparent;
+  color: #666666;
+  box-shadow: none;
+}
+
+.jm-btn--ghost:hover:not(:disabled) {
+  background: rgba(0, 0, 0, 0.05);
+  color: #333333;
+}
+
+.jm-btn--ghost:active:not(:disabled) {
+  background: rgba(0, 0, 0, 0.08);
+  transform: scale(0.97);
+}
+
+/* 全宽 */
+.jm-btn--full-width {
+  width: 100%;
+}

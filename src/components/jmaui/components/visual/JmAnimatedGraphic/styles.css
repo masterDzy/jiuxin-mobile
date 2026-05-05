@@ -1,0 +1,75 @@
+/**
+ * JmAnimatedGraphic Styles
+ * 动画图形组件样式
+ */
+
+.jm-animated-graphic {
+  display: inline-block;
+  pointer-events: none;
+}
+
+.jm-animated-graphic svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* 呼吸动画 */
+.jm-animation-breathe {
+  animation: jm-breathe var(--jm-duration, 3s) ease-in-out infinite;
+}
+
+@keyframes jm-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(0.95); }
+}
+
+/* 浮动动画 */
+.jm-animation-float {
+  animation: jm-float var(--jm-duration, 4s) ease-in-out infinite;
+}
+
+@keyframes jm-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* 摇摆动画 */
+.jm-animation-skew {
+  animation: jm-skew var(--jm-duration, 3s) ease-in-out infinite;
+}
+
+@keyframes jm-skew {
+  0%, 100% { transform: skewX(0deg); }
+  25% { transform: skewX(5deg); }
+  75% { transform: skewX(-5deg); }
+}
+
+/* 脉冲动画 */
+.jm-animation-pulse {
+  animation: jm-pulse var(--jm-duration, 2s) ease-in-out infinite;
+}
+
+@keyframes jm-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* 旋转动画 */
+.jm-animation-rotate {
+  animation: jm-rotate var(--jm-duration, 8s) linear infinite;
+}
+
+@keyframes jm-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* 闪光动画 */
+.jm-animation-shimmer {
+  animation: jm-shimmer var(--jm-duration, 3s) ease-in-out infinite;
+}
+
+@keyframes jm-shimmer {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.3); }
+}

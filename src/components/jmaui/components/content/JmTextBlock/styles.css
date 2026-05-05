@@ -1,0 +1,41 @@
+/**
+ * JmTextBlock Styles
+ * 文本块组件样式
+ */
+
+.jm-text-block {
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.jm-text-block--left {
+  text-align: left;
+}
+
+.jm-text-block--center {
+  text-align: center;
+}
+
+.jm-text-block--right {
+  text-align: right;
+}
+
+.jm-text-block__title {
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 0.5em;
+}
+
+.jm-text-block__title--sm { font-size: 14px; }
+.jm-text-block__title--base { font-size: 16px; }
+.jm-text-block__title--lg { font-size: 20px; }
+.jm-text-block__title--xl { font-size: 24px; }
+
+.jm-text-block__content {
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+}
+
+.jm-text-block__content--xs { font-size: 13px; }
+.jm-text-block__content--sm { font-size: 14px; }
+.jm-text-block__content--base { font-size: 16px; }
+.jm-text-block__content--lg { font-size: 18px; }

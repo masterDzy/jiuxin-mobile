@@ -1,0 +1,53 @@
+/**
+ * JmFooter Styles
+ * 页脚组件样式
+ */
+
+.jm-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 56px;
+  padding: 0 16px;
+  background: #ffffff;
+  border-top: 1px solid #e0e0e0;
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.jm-footer--icon-top-text-bottom {
+  height: 64px;
+  padding-top: 8px;
+}
+
+.jm-footer__tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex: 1;
+  height: 100%;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.jm-footer__tab:active {
+  opacity: 0.6;
+}
+
+.jm-footer__tab-icon {
+  width: 24px;
+  height: 24px;
+  color: #6b6b6b;
+}
+
+.jm-footer__tab-label {
+  font-size: 10px;
+  color: #6b6b6b;
+}
+
+.jm-footer__tab--active .jm-footer__tab-icon,
+.jm-footer__tab--active .jm-footer__tab-label {
+  color: #D94E3D;
+}

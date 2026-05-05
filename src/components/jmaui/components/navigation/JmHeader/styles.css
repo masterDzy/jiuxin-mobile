@@ -1,0 +1,69 @@
+/**
+ * JmHeader Styles
+ * 页头组件样式
+ */
+
+.jm-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  padding: 0 16px;
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.jm-header--landing {
+  background: #fafafa;
+}
+
+.jm-header--tool {
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.jm-header--minimal {
+  background: transparent;
+}
+
+.jm-header--transparent {
+  background: transparent;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.jm-header--largeTitle {
+  background: #fafafa;
+  height: 52px;
+}
+
+.jm-header--search {
+  background: #ffffff;
+  height: 52px;
+}
+
+.jm-header__title {
+  flex: 1;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.jm-header__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #1a1a1a;
+}
+
+.jm-header__btn:active {
+  opacity: 0.6;
+}

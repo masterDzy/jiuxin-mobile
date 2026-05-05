@@ -1,0 +1,51 @@
+.jm-nine-palace {
+  position: relative;
+  width: 241px;
+  height: 241px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.jm-nine-palace__cell {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1s ease;
+  box-sizing: border-box;
+}
+.jm-nine-palace__cell.visible {
+  opacity: 1;
+}
+.jm-nine-palace__symbol {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 1px;
+  font-family: 'Noto Serif SC', serif;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.jm-nine-palace__main {
+  font-family: 'Noto Sans SC','PingFang SC',sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: inherit;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+.jm-nine-palace__main.show { opacity: 1; }
+.jm-nine-palace__sub {
+  font-family: 'Noto Sans SC','PingFang SC',sans-serif;
+  font-size: 10px;
+  color: inherit;
+  margin-top: 0px;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+.jm-nine-palace__sub.show { opacity: 1; }

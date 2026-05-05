@@ -1,0 +1,77 @@
+{
+  "updatedAt": "2026-05-03T21:06:55.602Z",
+  "missions": [
+    {
+      "id": "session:fd665572-6aff-4700-aa5f-1223c4a43adf:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-04-30T15:58:39.414Z",
+      "updatedAt": "2026-04-30T16:54:55.518Z",
+      "status": "done",
+      "workerCount": 1,
+      "taskCounts": {
+        "total": 1,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 0,
+        "completed": 1,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "code-reviewer:a9a330a",
+          "role": "code-reviewer",
+          "ownership": "a9a330af0be02c5ed",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-30T16:54:55.518Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:a9a330af0be02c5ed:2026-04-30T15:58:39.414Z",
+          "at": "2026-04-30T15:58:39.414Z",
+          "kind": "update",
+          "agent": "code-reviewer:a9a330a",
+          "detail": "started code-reviewer:a9a330a",
+          "sourceKey": "session-start:a9a330af0be02c5ed"
+        },
+        {
+          "id": "session-stop:a9a330af0be02c5ed:2026-04-30T16:00:45.392Z",
+          "at": "2026-04-30T16:00:45.392Z",
+          "kind": "completion",
+          "agent": "code-reviewer:a9a330a",
+          "detail": "completed",
+          "sourceKey": "session-stop:a9a330af0be02c5ed"
+        },
+        {
+          "id": "session-stop:a2fae1fcc79ac6534:2026-04-30T16:41:22.051Z",
+          "at": "2026-04-30T16:41:22.051Z",
+          "kind": "completion",
+          "agent": "code-reviewer:a9a330a",
+          "detail": "completed",
+          "sourceKey": "session-stop:a2fae1fcc79ac6534"
+        },
+        {
+          "id": "session-stop:a9eed4406ccdb0a35:2026-04-30T16:47:11.956Z",
+          "at": "2026-04-30T16:47:11.956Z",
+          "kind": "completion",
+          "agent": "code-reviewer:a9a330a",
+          "detail": "completed",
+          "sourceKey": "session-stop:a9eed4406ccdb0a35"
+        },
+        {
+          "id": "session-stop:a77dd64af0195e3b4:2026-04-30T16:54:55.518Z",
+          "at": "2026-04-30T16:54:55.518Z",
+          "kind": "completion",
+          "agent": "code-reviewer:a9a330a",
+          "detail": "completed",
+          "sourceKey": "session-stop:a77dd64af0195e3b4"
+        }
+      ]
+    }
+  ]
+}

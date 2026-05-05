@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Variant C — 全红统一</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #1a1a1a;
+  background: #fafafa;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: env(safe-area-inset-top, 40px);
+  padding-bottom: env(safe-area-inset-bottom, 20px);
+}
+.phone-frame {
+  width: 375px;
+  margin: 0 auto;
+  background: #fafafa;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+  position: relative;
+}
+.logo { margin-top: 48px; }
+.logo svg { width: 100px; height: auto; display: block; }
+.brand-group {
+  margin-top: 20px;
+  background: #f8f8f8;
+  border-radius: 16px;
+  padding: 3px 24px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.jiuxin { font-family: 'cwTeXMing', 'Noto Serif SC', serif; font-size: 24px; font-weight: 700; color: #2a2a2a; letter-spacing: 0.5px; }
+.dash { color: rgba(42,42,42,0.5); font-size: 12px; }
+.slogan { font-family: 'Noto Sans SC', sans-serif; font-size: 18px; color: rgba(42,42,42,0.85); font-weight: 500; letter-spacing: 0.5px; }
+.btn-area {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 280px;
+}
+.btn-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.btn:hover { opacity: 0.9; transform: scale(0.97); }
+.btn-solid { background: #da5342; color: #fff; border: none; }
+.spacer { flex: 1; }
+.lunar {
+  position: absolute;
+  bottom: 40px;
+  right: 20px;
+  z-index: 20;
+  width: 60px;
+  height: 60px;
+  background: rgba(0,0,0,0.05);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #999;
+}
+.variant-label {
+  position: fixed;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  z-index: 999;
+}
+</style>
+</head>
+<body>
+<div class="variant-label">C: 全红统一</div>
+<div class="phone-frame">
+  <div class="logo">
+    <svg viewBox="0 0 132 147">
+      <path fill="#D94E3D" d="M32,92 C32.28,100.42 38.98,102.32 44.75,95.75 C50.53,89.18 50.61,88.05 53.33,79.33 C56.05,70.61 52.68,70.64 45,72 C43.91,72.49 43.1,72.62 42,73 C35.8,75.13 31.94,70.35 37.25,66.25 C42.56,62.15 46.74,64.55 52.07,61.07 C57.41,57.6 48.4,53.36 47,50 C46.75,48.01 47.88,45.53 50,45 C57.72,43.06 58.97,55.32 62,59 C68.21,57.67 81.62,56.64 83.77,65.23 C85.92,73.82 79.98,84.87 71,85 C71,83.67 71,82.33 71,81 C71.1,76.54 84.63,67.02 72.75,64.25 C60.88,61.47 65.79,75.57 60.75,80.75 C55.71,85.93 57.94,96.56 52.1,101.1 C46.26,105.63 41.97,109.75 36,114 C35.26,115.89 39.76,116.8 36,117 C49.22,128.64 83.7,127.59 95,115 C95.82,113.64 95.57,110.61 96,109 C88.05,110.48 80.18,111.45 73.77,106.23 C67.36,101.01 61.47,93.01 70,89 C67.76,103.66 87,106.52 96,100 C95.67,99.58 97.95,96.21 98,96 C98,88.23 98.92,78.32 97,71 C95.08,63.69 97.81,55.56 95,49 C93.67,48.62 91.64,46.94 93,46 C87.95,37.57 85.11,26.84 74.02,24.98 C62.94,23.11 52.26,17.96 43.3,26.3 C34.34,34.65 35.07,45.07 33.33,56.33 C31.59,67.59 33.01,80.54 32,92 Z"/>
+      <path fill="#A6BA43" d="M94,43 C94.1,43.32 96.22,47.41 95,48 C96.73,47.22 98.03,48.83 99,49 C108.91,50.47 119.59,42.78 121,33 C114.8,34.18 108,34.73 103,38 C100.87,39.95 100.21,43.85 97,44 C96.86,42.19 97.44,39.92 99,39 C99.54,33.02 96.62,24.71 90,24 C88.28,31.05 92.87,36.78 94,43 Z"/>
+      <path fill="#B8C667" d="M99,39 C97.44,39.92 96.86,42.19 97,44 C100.21,43.85 100.87,39.95 103,38 C102.41,38.39 96.76,41 99,39 Z"/>
+      <path fill="#F0E0B4" d="M94,46 C94.19,47.58 94.29,46.93 95,48 C96.22,47.41 94.1,43.32 94,43 C94.18,43.96 93.88,45.03 94,46 Z"/>
+    </svg>
+  </div>
+
+  <div class="brand-group">
+    <span class="jiuxin">九信</span>
+    <span class="dash">—</span>
+    <span class="slogan">时运伙伴！</span>
+  </div>
+
+  <div class="btn-area">
+    <div class="btn-row">
+      <button class="btn btn-solid">我们的服务</button>
+      <button class="btn btn-solid">立刻预约</button>
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-solid">运势解读</button>
+      <button class="btn btn-solid">互动园地</button>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="lunar">万年历</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.jm-leaf-logo { display: block; }
+.jm-leaf-logo .leaf {  animation: leafFloat 3s ease-in-out infinite alternate;transform-origin: center; }
+@keyframes leafFloat {
+  0% { transform: scale(0.92); }
+  100% { transform: scale(1.053); }
+}

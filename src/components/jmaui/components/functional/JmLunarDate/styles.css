@@ -1,0 +1,46 @@
+/**
+ * JmLunarDate Styles
+ * 万年历组件样式
+ *
+ * 布局A（极简一行）：5月5日 · 己卯日 · 宜嫁娶
+ */
+
+.jm-lunar-date {
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* ── 布局A：一行式 ── */
+.jm-lunar-date--inline {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 0;
+  flex-wrap: wrap;
+}
+
+.jm-lunar-date__date {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
+.jm-lunar-date__sep {
+  font-size: 10px;
+  font-weight: 400;
+  opacity: 0.6;
+  margin: 0 1px;
+  line-height: 1;
+}
+
+.jm-lunar-date__ganzhi {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.jm-lunar-date__yi {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+}

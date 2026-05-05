@@ -1,0 +1,91 @@
+/**
+ * BgGraphics Styles
+ * 背景装饰组件样式
+ */
+
+.jm-bg-graphics {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.jm-bg-graphics--full {
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.jm-bg-graphics--section {
+  top: 0;
+  left: 0;
+  width: 132px;
+  height: auto;
+}
+
+.jm-bg-graphics__img {
+  width: 132px;
+  height: auto;
+  display: block;
+}
+
+.jm-bg-graphics__img--blur {
+  filter: blur(var(--jm-blur, 0px)) drop-shadow(0 0 8px rgba(139, 42, 42, 0.5));
+}
+
+/* 动画叶子 */
+.jm-animation-breathe .leaf {
+  transform-origin: 95px 34px;
+  animation: jm-breathe 3s ease-in-out infinite;
+}
+
+/* 手部摇晃 */
+.jm-animation-skew #branches {
+  transform-origin: center bottom;
+  animation: jm-skew 3s ease-in-out infinite;
+}
+
+/* 动画类 */
+.jm-animation-breathe {
+  animation: jm-breathe 3s ease-in-out infinite;
+}
+
+.jm-animation-float {
+  animation: jm-float 3s ease-in-out infinite;
+}
+
+.jm-animation-skew {
+  animation: jm-skew 3s ease-in-out infinite;
+}
+
+.jm-animation-pulse {
+  animation: jm-pulse 2s ease-in-out infinite;
+}
+
+/* 关键帧动画 */
+@keyframes jm-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(0.97); }
+}
+
+@keyframes jm-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes jm-skew {
+  0%, 100% { transform: skewX(0deg); }
+  50% { transform: skewX(28deg); }
+}
+
+@keyframes jm-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes jm-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
