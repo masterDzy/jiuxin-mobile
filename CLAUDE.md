@@ -96,15 +96,35 @@ mobile/
 ├── src/
 │   ├── app/
 │   │   ├── page.tsx      # 首页
-│   │   ├── [slug]/       # 动态 slug 路由 (页面渲染)
-│   │   └── test/         # 测试目录 (图片、组件、字体等测试)
+│   │   ├── services/     # 我们的服务页面（静态页面）
+│   │   ├── booking/      # 预约页面（静态页面）
+│   │   ├── knowledge/     # 知识页面（静态页面）
+│   │   ├── shop/         # 商城页面（静态页面）
+│   │   ├── yunshi/       # 运势页面（静态页面）
+│   │   ├── user/         # 用户模块（login/profile）
+│   │   └── p/[slug]/    # 动态页面（运营内容）
 │   └── components/       # 组件
+├── docs/pages/           # 页面需求文档
 ├── public/              # 静态资源
 │   └── assets/
 │       └── images/     # 背景图通过软链接指向 shared/assets/images/backgrounds
 ├── package.json
 └── next.config.ts        # 代理到后端 :8008
 ```
+
+### 路由架构：「静态页面 + 动态组件」
+
+**固定页面（静态路由）**：页面骨架固定，内容从 API 加载
+- `/services` — 我们的服务
+- `/booking` — 预约
+- `/knowledge` — 知识
+- `/yunshi` — 运势
+- `/shop` — 商城
+- `/user/login` — 登录
+- `/user/profile` — 个人中心
+
+**动态页面（/p/[slug]）**：页面结构和内容从页面搭建器获取
+- `/p/[slug]` — 运营落地页（如 `/p/qimen`）
 
 ### 测试目录 `app/test/`
 
@@ -131,9 +151,10 @@ app/test/
 
 ## 双库隔离
 
-- **Mobile 端** 只允许从 `jiuxin_mobile` 读取
+- **Mobile 端** 只允许从 `jiuxin_mobile` 读取页面内容
 - **页面读取**：`GET /api/v1/pages/content/:slug` → `get_db_mobile` → `jiuxin_mobile.published_pages`
 - **禁止**从 `jiuxin_admin` 读取页面数据
+- **产品数据（services）不受隔离约束**：services 表在 `jiuxin_admin` 库中，**多端共享**，移动端直接读取 admin 库
 
 ---
 
@@ -160,7 +181,20 @@ bun run build      # 生产构建
 
 ## 页面渲染
 
-- 移动端通过 `[slug]/page.tsx` 渲染已发布的页面
+### 我们的服务 `/services`
+
+**路径**: `app/services/page.tsx`
+
+**接口**: 调用 `/api/v1/mobile/services/categories` 和 `/api/v1/mobile/services`
+
+**布局**: `JmOursHeader` + 分类列表 + 服务卡片轮播
+
+**卡片模式**: 点击分类进入卡片模式，显示服务详情、翻页按钮（上一个/下一个）、返回目录按钮、民俗化标签快捷入口
+
+### 页面渲染
+
+- 移动端通过 `p/[slug]/page.tsx` 渲染已发布的页面
+- 路由格式：`/p/{slug}`（如 `/p/qimen`）
 - 调用后端 API `/api/v1/pages/content/{slug}` 获取页面内容（从 `jiuxin_mobile` 读取）
 - 无需认证（公开内容）
 
@@ -177,18 +211,33 @@ jmaui/components/
 ├── content/          # 内容组件
 │   ├── JmBrandBadge/   # 品牌徽章（九信—时运伙伴）
 │   ├── JmHeroBanner/   # 英雄横幅
+│   ├── JmServiceCard/   # 服务产品卡片
+│   ├── JmServiceCarousel/ # 服务卡片走马灯
 │   └── JmTextBlock/    # 文本块
 ├── functional/        # 功能组件
 │   └── JmLunarDate/    # 万年历（lunar-javascript 驱动）
 ├── navigation/       # 导航组件
 │   ├── JmFooter/       # 页脚
-│   └── JmHeader/       # 页头
+│   ├── JmHeader/       # 页头
+│   └── JmOursHeader/   # "我们的服务"专用页眉（含玫红竖线装饰）
 └── visual/           # 视觉组件
     ├── BgGraphics/      # 背景图形
     ├── JmAnimatedGraphic/ # 动画图形（预定义 SVG 变体）
     ├── JmLeafLogo/      # 浮叶 Logo（九信品牌图形）
     └── JmNinePalace/    # 九宫格（3×3 策略展示舞台）
 ```
+
+### 组件详情
+
+#### JmServiceCard / JmServiceCarousel
+- **JmServiceItem 类型**: 完整服务数据结构，含 name/slug/price/origin/description/content_items/consultation_mode/duration 等
+- **用途**: 服务产品卡片展示（单个）和横向滚动展示（走马灯）
+- **翻页功能**: 内置上下翻页按钮（sv-prev/sv-next/sv-count），支持 total/currentIndex/onPrev/onNext props
+
+#### JmSer_jLab（民俗化标签）
+- **用途**: 将服务名称民俗化显示（如"起名"→"取个名"）
+- **映射数据**: `src/lib/service-labels.ts` 硬编码
+- **颜色**: rose/vermilion/cyan/gold/green
 
 ### 组件规范
 
