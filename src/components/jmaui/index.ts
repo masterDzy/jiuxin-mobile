@@ -27,6 +27,8 @@ export { JmLunarDate } from './components/functional/JmLunarDate'
 // Components - Content
 export { JmTextBlock } from './components/content/JmTextBlock'
 export { JmHeroBanner } from './components/content/JmHeroBanner'
+export { JmPlannerList } from './components/content/JmPlannerList'
+export type { JmPlannerListProps, PlannerItem } from './components/content/JmPlannerList/props'
 
 // Components - Navigation
 export { JmHeader } from './components/navigation/JmHeader'
